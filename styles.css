@@ -1,78 +1,90 @@
-
 .page-title {
-    font-family: "Roboto", sans-serif;
-    font-weight: bold;
-    font-size: 56px;
-    letter-spacing: 0.02em;
-    line-height: 60px;
-    text-align: center;
+  color: #ffffff;
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 56px;
+  letter-spacing: 0.02em;
+  line-height: 1.07;
+  text-align: center;
 }
 .title-header2 {
-    font-family: "Roboto", sans-serif;
-    font-weight: bold;
-    font-size: 36px;
-    letter-spacing: 0.02em;
-
+  font-family: "Roboto", sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  letter-spacing: 0.02em;
+  text-align: center;
 }
 .title-header3 {
-    font-family: "Roboto", sans-serif;
-    font-weight: medium;
-    font-size: 20px;
-    letter-spacing: 0.02em;
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+  letter-spacing: 0.02em;
 }
 body {
-    background-color: #e5e5e5;
-    font-family: "Roboto", sans-serif;
-    font-weight: regular;
-    font-size: 16px;
-    line-height: 24px;
-    letter-spacing: 0.02em;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  letter-spacing: 0.02em;
 }
 .button-text {
-    font-family: "Roboto", sans-serif;
-    font-weight: medium;
-    font-size: 16px;
-    letter-spacing: 0.04em;
-    line-height: 24px;
-    color: #ffffff;
-    background-color: #4d5ae5;
-    border: none;
-    padding: 16px 32px;
-    cursor: pointer;
-    
+  font-family: "Roboto", sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  letter-spacing: 0.04em;
+  line-height: 1.5;
+  color: #ffffff;
+  background-color: #4d5ae5;
+  border: none;
+  padding: 16px 32px;
+  cursor: pointer;
 }
 .button-text:hover {
-    background-color: #404bbf;
+  background-color: #404bbf;
 }
 a {
-    color: #2e2f42
+  color: #2e2f42;
 }
 
 ul {
-   
-    font-family: "Roboto", sans-serif;
-    font-weight: regular;
-    font-size: 12px;
-    line-height: 16px;
-    letter-spacing: 0.04em;
-    text-decoration: underline;
+  list-style-type: none;
+  font-family: "Roboto", sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.33;
+  letter-spacing: 0.04em;
+  text-decoration: underline;
 }
 a:hover {
-    color: #404bbf;
+  color: #404bbf;
 }
 .studio:active {
-    color: #404bbf;
+  color: #404bbf;
 }
 .logo {
-    font-family: "Raleway", sans-serif;
-        font-weight: 700;
-        font-size: 18px;
-        line-height: 1.17;   
-        letter-spacing: 0.03em;
-        color: #4d5ae5;
-        text-transform: uppercase;
-        text-decoration: none;
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.17;
+  letter-spacing: 0.03em;
+  color: #4d5ae5;
+  text-transform: uppercase;
+  text-decoration: none;
 }
 .logo-dark {
-    color: #2e2f42
+  color: #2e2f42;
+}
+.logo-light {
+  color: #f4f4fd;
+}
+.section {
+  background-color: #2e2f42;
+  text-align: center;
+}
+.section2 {
+  background-color: #f4f4fd;
+}
+.footer {
+  color: #f4f4fd;
+  background-color: #2e2f42;
 }
