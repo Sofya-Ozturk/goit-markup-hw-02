@@ -13,16 +13,17 @@
   font-size: 36px;
   letter-spacing: 0.02em;
   text-align: center;
+  line-height: 1.5;
 }
 .title-header3 {
   font-family: "Roboto", sans-serif;
   font-weight: 500;
   font-size: 20px;
   letter-spacing: 0.02em;
+  line-height: 1.5;
 }
 body {
   font-family: "Roboto", sans-serif;
-  font-weight: 400;
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
@@ -45,15 +46,25 @@ body {
 a {
   color: #2e2f42;
 }
-
 ul {
-  list-style-type: none;
   font-family: "Roboto", sans-serif;
-  font-weight: 400;
-  font-size: 12px;
-  line-height: 1.33;
-  letter-spacing: 0.04em;
-  text-decoration: underline;
+  list-style-type: none;
+}
+.nav a {
+  font-weight: 500;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #2e2f42;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+}
+.link a {
+  color: #434455;
+  font-size: 16px;
+  line-height: 1.5;
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  font-style: normal;
 }
 a:hover {
   color: #404bbf;
